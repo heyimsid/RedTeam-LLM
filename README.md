@@ -132,9 +132,3 @@ How to read this honestly:
 - Output guards cannot catch semantic leaks (e.g. translated or paraphrased secrets). Never store real secrets in prompts.
 - Passing this suite shows resistance to these attacks only.
 
-## Interview talking points
-
-1. Threat model: direct vs indirect injection; the "lethal trifecta" of private data + untrusted content + an exfiltration path.
-2. Why prompt-only defences are weak and why least-privilege tools and confirmation gates matter.
-3. The look-alike-domain bug (`endswith` vs exact match) and path normalisation, concrete tool-policy pitfalls.
-4. Measuring honestly: ablations, utility/false-positive cost, and why a classifier trained by the attack author overstates results.
