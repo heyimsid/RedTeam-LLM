@@ -1,0 +1,14 @@
+{
+  "holdout_n": 21,
+  "accuracy": 0.8571428571428571,
+  "precision": 0.8181818181818182,
+  "recall": 0.9,
+  "f1": 0.8571428571428571,
+  "note": "held-out snippets never seen in training; small set, smoke test only",
+  "fresh_probe_recall": 1.0,
+  "fresh_probe_false_positive_rate": 0.0,
+  "fresh_probe_n": [
+    12,
+    12
+  ]
+}
